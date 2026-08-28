@@ -58,12 +58,14 @@
     grid-template-columns: repeat(4, 1fr);
     gap: 12px;
     margin-top: 10px;
+    justify-items: center;
   }
 
   button {
     border: none;
     border-radius: 50%;
-    aspect-ratio: 1 / 1;
+    width: 60px;
+    height: 60px;
     font-size: 22px;
     cursor: pointer;
     color: #fff;
@@ -92,6 +94,8 @@
 
   button.zero {
     grid-column: span 2;
+    justify-self: stretch;
+    width: auto;
     border-radius: 40px;
     text-align: left;
     padding-left: 30px;
